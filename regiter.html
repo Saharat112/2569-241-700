@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ลงทะเบียนผู้สมัครงาน</title>
+</head>
+
+<body>
+    <center>
+        <header>
+            <h1>ลงทะเบียนผู้สมัครงาน</h1>
+            <h2>ประวัติสมัครงาน</h2>
+        </header>
+    </center>
+    <main>
+        <center>
+            <form>
+                <fieldset>
+                    <h3>ข้อมูลบัญชี</h3>
+                    <table>
+                        <tr>
+                            <td><label label for="first-name">ชื่อ</label><br>
+                                <input id="first-name" name="first-name" type="text">
+                            </td>
+                            <td><label for="last-name">นามสกุล</label><br>
+                                <input id="last-name" name="last-name" type="text">
+                            </td>
+                        </tr>
+                    </table>
+                    </p>
+                    <p>
+                        <label for="sex">เพศ</label><br>
+                        <input id="sex" name="sex" type="text" size="40" required>
+                    </p>
+                    <p>
+                        <label for="email">อีเมล</label><br>
+                        <input id="email" name="email" type="email" size="40" required>
+                    </p>
+
+                    <p>
+                        <label for="password">รหัสผ่าน</label><br>
+                        <input id="password" name="password" type="password" size="40" required>
+                    </p>
+                    <p>
+                        <label for="job-title">ตำแหน่งงานที่ต้องการ</label><br>
+                        <input id="job-title" name="job-title" type="text" size="40" required>
+                    </p>
+                    <p>
+                        <label for="job-type">ประเภทงานที่สนใจ</label><br>
+                        <input id="job-type" name="job-type" type="text" size="40" required>
+                    </p>
+                    <p>
+                        <label for="salary">เงินเดือนที่ต้องการ</label><br>
+                        <input id="salary" name="salary" type="text" size="40" required>
+                    </p>
+                    <p>
+                        <label for="province">จังหวัดที่สนใจทำงาน</label><br>
+                        <input id="province" name="province" type="text" size="40" required>
+                    </p>
+                    <p>
+                        <label for="district">อำเภอ-เขตที่สนใจทำงาน</label><br>
+                        <input id="district" name="district" type="text" size="40" required>
+                    </p>
+
+                    <p>รูปแบบงานที่ต้องการ</p>
+                    <label>
+                        <input type="checkbox" name="work-type" value="full-time">
+                        พนักงานประจำ
+                    </label>
+                    <label>
+                        <input type="checkbox" name="work-type" value="part-time">
+                        พาร์ทไทม์
+                    </label>
+                    <label>
+                        <input type="checkbox" name="work-type" value="intern">
+                        นักศึกษาฝึกงาน
+                    </label>
+                    <p>
+                        <button type="submit"
+                            style="background-color: #2196f3; color: white; font-size: 18px; padding: 12px 32px; border: none;">
+                            ลงทะเบียน
+                        </button>
+                    </p>
+                </fieldset>
+        </center>
+        </form>
+    </main>
+</body>
+
+</html>
