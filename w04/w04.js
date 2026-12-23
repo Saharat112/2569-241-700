@@ -14,7 +14,8 @@ console.log(typeof {name: 'Mike'})
 let nothing
 console.log(typeof nothing)
 
-// ---------- W04-P2: operator และข้อความ ----------
+//W04-P2: operator และข้อความ
+
 const a = 12
 const b = 5
 console.log(a + b, a - b, a * b, a / b, a % b)
